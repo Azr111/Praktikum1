@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Portofolio Azri Zaki Mushodiq Kustiwa 247006111174</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="intro">
+            <a href="#about" class="home-link">
+                <h1>Azri Zaki Mushodiq Kustiwa</h1>
+            </a>
+            <p>Mahasiswa Informatika</p>
+        </div>
+        <nav>
+            <div>
+                <a href="#skill">Skills</a>
+                <a href="#project">Project</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h3>About Me</h3>
+        <img class="foto" src="assets/r1.jpeg" alt="foto">
+        <p>Saya adalah seorang mahasiswa Informatika yang memiliki antusiasme tinggi dalam mengeksplorasi ekosistem pengembangan aplikasi web, baik dari sisi fungsionalitas pemrograman maupun estetika desain sistem. Bagi saya, pemrograman bukan sekadar menulis baris kode, melainkan sebuah proses pemecahan masalah yang kreatif untuk menghadirkan solusi digital yang efisien. Saya selalu bersemangat untuk mempelajari teknologi terbaru dan mengimplementasikannya ke dalam berbagai proyek eksperimental. Fokus utama saya adalah terus meningkatkan kemampuan teknis dan ketajaman problem solving guna membangun aplikasi yang inovatif, responsif, dan memberikan nilai bagi penggunanya</p>
+    </section>
+
+    <section id="skill">
+        <h3>Skill</h3>
+        <div class="card-container">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Java</div>
+        </div>
+    </section>
+
+    <section id="project">
+        <h3>Project</h3>
+        <div class="card-container">
+            <div class="card">
+                <h3>Website Edukasi</h3>
+                <p>Website pembelajaran Kalkulus</p>
+            </div>
+            <div class="card">
+                <h3>Aplikasi Kasir</h3>
+                <p>Program kasir sederhana</p>
+            </div>
+            <div class="card">
+                <h3>Aplikasi Keuangan</h3>
+                <p>Prototype manajemen keuangan</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3>Contact</h3>
+        <div class="logo-contact">
+            <a href="https://www.instagram.com/azrizaki18/"><img class="logo" src="assets/ig.png" alt="ig"></a>
+            <a href="https://github.com/Azr111"><img class="logo" src="assets/github.png" alt="github"></a>
+            <a href="mailto:azrizaki700@gmail.com"><img class="logo" src="assets/mail.png" alt="email"></a>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+
+</html>
